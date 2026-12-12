@@ -2,6 +2,8 @@
 
 Predict, at booking time, whether a hotel booking will be cancelled (`is_canceled`), explain the score, and use it in a Streamlit app.
 
+**Live app:** <https://hotel-cancellation-risk-ml.streamlit.app> (Streamlit Community Cloud, Python 3.12)
+
 ## Files
 | File | Content |
 |---|---|
@@ -27,7 +29,7 @@ python -m pip install -r requirements.txt
 python -m jupyter nbconvert --to notebook --execute --inplace Hotel_Cancellation_Project.ipynb
 python -m streamlit run app.py
 ```
-The second command re-runs the notebook (≈ 2 minutes) and re-creates `models/hotel_model.joblib`. You can also open the notebook in Jupyter / VS Code and *Run All*. The app opens at <http://localhost:8501>. No online deployment is required; these local instructions are supplied.
+The second command re-runs the notebook (≈ 2 minutes) and re-creates `models/hotel_model.joblib`. You can also open the notebook in Jupyter / VS Code and *Run All*. The app opens at <http://localhost:8501>. The same app is also deployed online at the live link above.
 
 ## Results (summary)
 | Model | Default CV F1 | Tuned CV F1 | CV ROC-AUC (default) |
